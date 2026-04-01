@@ -1,0 +1,15 @@
+body { font-family: sans-serif; margin: 0; padding: 0; }
+header { background: #333; color: white; padding: 15px; display: flex; justify-content: space-between; }
+header nav a { color: white; text-decoration: none; margin-left: 15px; }
+
+.hero { background: url('your-image.jpg') center/cover; height: 300px; display: flex; align-items: center; justify-content: center; color: white; }
+
+.form-container { width: 400px; margin: 20px auto; border: 1px solid #ccc; }
+.form-header { background: #007bff; color: white; padding: 10px; text-align: center; font-weight: bold; }
+form { padding: 20px; }
+input { width: 100%; padding: 8px; margin: 10px 0; box-sizing: border-box; }
+.buttons { display: flex; gap: 10px; }
+.btn-submit { background: #28a745; color: white; border: none; padding: 10px 20px; }
+.btn-reset { background: #dc3545; color: white; border: none; padding: 10px 20px; }
+
+footer { background: #333; color: white; text-align: center; padding: 10px; position: fixed; bottom: 0; width: 100%; }
